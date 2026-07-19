@@ -6,3 +6,6 @@ def test_basic_math():
 
 def test_multiply():
     assert multiply(3, 5) == 15, "фунцция отработала неправильно"
+
+def test_multiply_negative():
+    assert multiply(-3, 5) == - 15, "фунцция отработала неправильно"
